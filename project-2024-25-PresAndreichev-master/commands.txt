@@ -1,0 +1,4 @@
+cabal run worlde -- assistant n oxford3000.txt
+cabal run wordle -- game n oxford3000.txt expert/easy/ anything else is normal
+
+
